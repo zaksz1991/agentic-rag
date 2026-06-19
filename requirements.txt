@@ -1,0 +1,23 @@
+# Agentic RAG with LangGraph — Requirements
+# Install with: pip install -r requirements.txt
+
+# LangChain ecosystem
+langchain>=0.2.0
+langchain-openai>=0.1.0
+langchain-community>=0.2.0
+langchain-chroma>=0.1.0
+
+# Graph workflow engine
+langgraph>=0.2.0
+
+# Vector database
+chromadb>=0.5.0
+
+# PDF loading
+pypdf>=4.0.0
+
+# Embeddings (fallback / local option)
+sentence-transformers>=2.7.0
+
+# OpenAI client (pulled in by langchain-openai, pinned for stability)
+openai>=1.30.0
